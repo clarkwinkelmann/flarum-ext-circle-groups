@@ -10,7 +10,7 @@
     "type": "flarum-extension",
     "license": "MIT",
     "require": {
-        "flarum/core": "^1.2"
+        "flarum/core": "^2.0"
     },
     "authors": [
         {
@@ -33,9 +33,6 @@
                 "backgroundColor": "#b72a2a",
                 "color": "#fff"
             }
-        },
-        "flagrow": {
-            "discuss": "https://discuss.flarum.org/d/20544"
         }
     }
 }
