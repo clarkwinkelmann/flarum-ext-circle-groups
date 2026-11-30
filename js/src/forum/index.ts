@@ -6,7 +6,12 @@ app.initializers.add('clarkwinkelmann-circle-groups', () => {
 
     extend(Avatar.prototype, 'view', function (vdom, vnode) {
         const {user} = vnode.attrs as IAvatarAttrs;
-        const groups = user?.groups();
+
+        if (!user) {
+            return;
+        }
+
+        const groups = user.groups();
 
         // If a user has no groups or groups have not been loaded, false might be returned
         // We'll skip this part if this happens
